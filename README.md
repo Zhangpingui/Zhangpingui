@@ -1,10 +1,28 @@
-<p align="right">English · <a href="https://github.com/Zhangpingui/Zhangpingui/blob/main/README.zh-CN.md">简体中文</a></p>
+# Hi, I'm pinguier 👋
 
-I’m a master’s student in artificial intelligence at **Xidian University**. I worked on LLM evaluation at **ByteDance**, then on harness engineering for AI applications at **Tencent**.
+**LLM Evaluation & AI Agents** &nbsp; [简体中文](https://github.com/Zhangpingui/Zhangpingui/blob/main/README.zh-CN.md)
 
-### What I’m working on
+<img align="right" width="21%" src="./assets/pinguier.png" alt="A pixel cat in teal headphones typing on a laptop" />
 
-- **LLM evaluation** · If a model solves a task once, how often can it do it again? I compare repeated runs to see how the answers, latency and token usage vary.
-- **AI agents** · I build agents that plan tasks, retrieve context and call tools. I’m especially interested in how the information an agent sees at each step shapes its next decision.
+I'm a master's student in AI at **Xidian University**. When a model gets a task right, my next question is usually *“Can it do it again?”*
 
-I’d love to collaborate with others on open-source tools for model evaluation and agent development.
+- 💼 **Previously** — LLM evaluation at **ByteDance**, then AI app harnesses at **Tencent**.
+- 🧪 **Measuring** — How answers, latency and token usage vary across repeated runs.
+- 🤖 **Building** — Agents that plan tasks, retrieve information and call tools.
+- 🔍 **Exploring** — How does changing the context affect which tool an agent chooses?
+- 💬 **Open source** — Working on evals or agents? [Let's talk.](https://github.com/Zhangpingui/Zhangpingui/issues)
+
+### 🛠️ Tech Stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" height="32" alt="Python" title="Python" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/streamlit/streamlit-original.svg" height="32" alt="Streamlit" title="Streamlit" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/redis/redis-original.svg" height="32" alt="Redis" title="Redis" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" height="32" alt="pytest" title="pytest" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" height="32" alt="Git" title="Git" />
+</p>
+
+### 📊 GitHub Activity
+
+<img width="100%" src="https://ghchart.rshah.org/119975/Zhangpingui" alt="GitHub contribution calendar for Zhangpingui" />
