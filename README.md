@@ -10,7 +10,8 @@ I'm a master's student in AI at **Xidian University**. When a model gets a task 
 - 🧪 **Measuring** — How answers, latency and token usage vary across repeated runs.
 - 🤖 **Building** — Agents that plan tasks, retrieve information and call tools.
 - 🔍 **Exploring** — How does changing the context affect which tool an agent chooses?
-- 💬 **Open source** — Working on evals or agents? [Let's talk.](https://github.com/Zhangpingui/Zhangpingui/issues)
+- 🎧 **Outside of work** — I enjoy working out and listening to Jay Chou and Stefanie Sun.
+- 📬 **Email** — [pinguier@163.com](mailto:pinguier@163.com) · I'd love to collaborate on open-source evals and agents.
 
 ### 🛠️ Tech Stack
 
