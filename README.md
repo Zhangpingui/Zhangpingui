@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/xian.svg" width="100%" alt="pinguier · LLM evaluation and AI agents · Xi’an at dusk">
-</p>
-
 <p align="right">English · <a href="https://github.com/Zhangpingui/Zhangpingui/blob/main/README.zh-CN.md">简体中文</a></p>
 
 I’m a master’s student in artificial intelligence at **Xidian University**. I worked on LLM evaluation at **ByteDance**, then on harness engineering for AI applications at **Tencent**.

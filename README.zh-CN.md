@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/xian.svg" width="100%" alt="pinguier · 大模型评测与智能体开发 · 西安暮色">
-</p>
-
 <p align="right"><a href="https://github.com/Zhangpingui">English</a> · 简体中文</p>
 
 你好，我是 **pinguier**，目前在**西安电子科技大学**攻读人工智能专业硕士学位。此前在**字节跳动**做大模型评测，后来在**腾讯**参与 AI 应用开发，主要关注智能体运行框架（Harness）的设计与实践。
