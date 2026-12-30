@@ -20,11 +20,11 @@ I'm a master's student in AI at **Xidian University**. When a model gets a task 
   - **Read-only agent core**: bounded read-only retrieval loop with no shell/write/send access; user edits turn into style samples for offline threshold replay.
   - **Single-machine stack**: Node 24 native `node:sqlite` (WAL + FTS5 + vector RRF), Next.js 15 UI, Tauri 2 desktop overlay, and a native macOS Swift (`AXUIElement`) WeCom bridge.
 
-### 🤝 Recent Open-Source Contributions
+### 🤝 Open-Source Contributions
 
-- **[openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai)** ([PRs](https://github.com/lakshaychhaba0001-sys/openbench-ai/pulls?q=is%3Apr+author%3AZhangpingui)) — Repeated-run variability HTML reports, side-by-side answer comparison dashboard, token/cost & median latency analysis, pinned Hugging Face dataset import, and repeat-group pilot planning.
-- **[dsh-engram](https://github.com/kenz1117/dsh-engram)** ([PRs](https://github.com/kenz1117/dsh-engram/pulls?q=is%3Apr+author%3AZhangpingui)) — Local-first cross-session agent memory: ingestion reliability (subagent filtering, model fallback, terminal error handling), backup/restore isolation, and SQLite subgraph query optimization.
-- **[agentscope](https://github.com/agentscope-ai/agentscope)** ([PRs](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AZhangpingui)) — Delegated async stream cleanup on `TeamPipeline` close and fail-fast handling when an acting stream ends without a `ToolResponse`.
+- **[openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai)** ([PRs](https://github.com/lakshaychhaba0001-sys/openbench-ai/pulls?q=is%3Apr+author%3AZhangpingui)) — Repeated-run variability reports, side-by-side answer comparison, cost/latency analysis, and HF dataset import.
+- **[dsh-engram](https://github.com/kenz1117/dsh-engram)** ([PRs](https://github.com/kenz1117/dsh-engram/pulls?q=is%3Apr+author%3AZhangpingui)) — Ingestion reliability, backup/restore isolation, and SQLite query optimization for local-first agent memory.
+- **Merged fixes in** [agentscope](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AZhangpingui), [pi-web](https://github.com/agegr/pi-web/pulls?q=is%3Apr+author%3AZhangpingui), [mcphub](https://github.com/samanhappy/mcphub/pulls?q=is%3Apr+author%3AZhangpingui), [Tracely-ai](https://github.com/Jwuthri/Tracely-ai/pulls?q=is%3Apr+author%3AZhangpingui), and [agent-trace](https://github.com/Siddhant-K-code/agent-trace/pulls?q=is%3Apr+author%3AZhangpingui) *(stream cleanup, Markdown math, schema coercion, OTel tracing, and eval scorers)*.
 
 ### 🛠️ Tech Stack
 

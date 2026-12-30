@@ -20,11 +20,11 @@
   - **只读 Agent + 风格自学习**：查证循环只开放只读检索、没有外发和写文件权限；每次人工改稿自动沉淀为风格样本，并支持离线回放标定阈值。
   - **零中间件单机全栈**：Node 24 原生 `node:sqlite`（WAL + FTS5 + 向量 RRF）+ Next.js 15 工作台 + Tauri 2 桌面悬浮审批 + macOS 原生 Swift（`AXUIElement`）企微桥。
 
-### 🤝 近期开源贡献
+### 🤝 开源贡献
 
-- **[openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai)**（[PR 记录](https://github.com/lakshaychhaba0001-sys/openbench-ai/pulls?q=is%3Apr+author%3AZhangpingui)）— 重复运行波动单文件 HTML 报告、跨轮答案并排对比看板、Token/成本与中位耗时分析、固定版本 Hugging Face 数据集导入及重复分组实验规划。
-- **[dsh-engram](https://github.com/kenz1117/dsh-engram)**（[PR 记录](https://github.com/kenz1117/dsh-engram/pulls?q=is%3Apr+author%3AZhangpingui)）— 本地优先的跨会话长期记忆：写入稳定性修复（子 Agent 过滤、模型回退、不可恢复错误终态跳过）、备份恢复隔离与 SQLite 子图查询性能优化。
-- **[agentscope](https://github.com/agentscope-ai/agentscope)**（[PR 记录](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AZhangpingui)）— `TeamPipeline` 关闭时的委托异步流清理，以及执行流缺少 `ToolResponse` 时的快速失败处理。
+- **[openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai)**（[PR 记录](https://github.com/lakshaychhaba0001-sys/openbench-ai/pulls?q=is%3Apr+author%3AZhangpingui)）— 重复运行波动报告、答案并排对比、成本与耗时统计及 HF 数据集导入。
+- **[dsh-engram](https://github.com/kenz1117/dsh-engram)**（[PR 记录](https://github.com/kenz1117/dsh-engram/pulls?q=is%3Apr+author%3AZhangpingui)）— 本地跨会话记忆的写入稳定性、备份恢复隔离与 SQLite 查询优化。
+- **其余已合入修复**：[agentscope](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+author%3AZhangpingui)、[pi-web](https://github.com/agegr/pi-web/pulls?q=is%3Apr+author%3AZhangpingui)、[mcphub](https://github.com/samanhappy/mcphub/pulls?q=is%3Apr+author%3AZhangpingui)、[Tracely-ai](https://github.com/Jwuthri/Tracely-ai/pulls?q=is%3Apr+author%3AZhangpingui)、[agent-trace](https://github.com/Siddhant-K-code/agent-trace/pulls?q=is%3Apr+author%3AZhangpingui)（异步流清理、Markdown 公式解析、参数转换、OTel 观测与评测打分器）。
 
 ### 🛠️ 技术栈
 
